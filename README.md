@@ -11,7 +11,9 @@
 - Git & GitHub
 
 ## 📌 Projects
-- Multi-Agent Travel Planner (In Progress)
+- Nexora - Multi Agentic RAG system and Browser Automation
+- SmartGrid AI - Energy Demand
+- Multi-Agent Travel Planner 
 - AI Home Design Assistant
 - VeriFit Platform
 
